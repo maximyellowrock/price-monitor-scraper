@@ -143,6 +143,16 @@ price-monitor-scraper/
 - Save the history in a database and draw a price chart
 
 ---
+## 🐧 Environment
+
+Built and tested on **Kubuntu Linux** with **Python 3** in a virtual environment (`venv`), using **VS Code**.
+
+On Linux, set it up like this:
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
 
 ## Author
 
